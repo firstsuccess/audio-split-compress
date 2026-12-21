@@ -1,0 +1,26 @@
+{
+  "name": "audio-split-compress",
+  "version": "0.1.0",
+  "description": "Browser-only audio splitting and compression for transcription",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prebuild": "node scripts/prepare-lame.js",
+    "predev": "node scripts/prepare-lame.js",
+    "release": "node scripts/release.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "dependencies": {
+    "@breezystack/lamejs": "1.2.7",
+    "fflate": "0.8.4",
+    "mp4box": "2.6.0",
+    "mpg123-decoder": "1.0.3"
+  },
+  "devDependencies": {
+    "vite": "8.4.4"
+  }
+}

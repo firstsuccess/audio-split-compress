@@ -1,0 +1,7 @@
+node_modules/
+dist/
+audio-split-compress.zip
+src/generated/
+.work/
+public/licenses/application-source.zip
+public/licenses/THIRD_PARTY_LICENSES.md
